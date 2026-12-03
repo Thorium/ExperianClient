@@ -5,7 +5,7 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <RootNamespace>Experian</RootNamespace>
     <PackageId>ExperianClient</PackageId>
-    <Version>1.2.4</Version>
+    <Version>1.2.5</Version>
     <Authors>Tuomas Hietanen</Authors>
     <PackageLicenseExpression>Unlicense</PackageLicenseExpression>
     <Description>For experian.com. Unofficial .NET client for Experian's developer-portal APIs. UK: Delphi Select (credit search, Identity Authenticate / AuthPlus, Detect, Affordability), KYC and PEP/sanctions, PowerCurve Customer Acquisition, Work Report, NED, IDP, Bank Account Verify, International Payments Verification, KYB, AML Flags, age and date of birth checks. US: Credit Profile, Instant Credit, SSN verification (eCBSV), Experian Verify. Netherlands and Spain: Web Data Insights. Brazil: Serasa Experian open banking. Most countries: Address, Email and Phone Validation, Client Gateway.</Description>
@@ -15,7 +15,10 @@
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>icon.png</PackageIcon>
-    <PackageReleaseNotes>v1.2.4:
+    <PackageReleaseNotes>v1.2.5:
+- ADDED: package project and repository URLs
+
+v1.2.4:
 - CHANGED: ExperianFailure.describe quotes an error body's error codes only (ExperianFailure.codesOf), not the body: a message can quote a name or an address. The body stays on ApiError and TokenRefused
 - FIXED: a Delphi Select application answer with nothing in Response, such as {} or an error's body under a success status, is InvalidResponse; it read as an applicant without a credit file
 - FIXED: a token answer that is JSON and no object is TokenRefused, not an InvalidOperationException
